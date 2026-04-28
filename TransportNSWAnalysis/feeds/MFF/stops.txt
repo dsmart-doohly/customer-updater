@@ -1,0 +1,5 @@
+stop_id,stop_code,stop_name,stop_lat,stop_lon,location_type,parent_station,wheelchair_boarding,platform_code
+209525,209525,"Manly, Wharf 2",-33.80050659,151.28395081,0,209573,1,2
+2000212,2000212,"Circular Quay, Wharf 2, Side A",-33.86078262,151.21212769,0,200020,1,2A
+200020,200020,"Circular Quay",-33.86130524,151.21081543,1,,1,
+209573,209573,"Manly Wharf",-33.79954147,151.28428650,1,,1,
